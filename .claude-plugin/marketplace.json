@@ -1,0 +1,16 @@
+{
+  "name": "claude-window-marks",
+  "owner": {
+    "name": "Martin Farach-Colton"
+  },
+  "metadata": {
+    "description": "The window-marks plugin for the Claude desktop app."
+  },
+  "plugins": [
+    {
+      "name": "window-marks",
+      "source": "./",
+      "description": "Marks Claude desktop sessions that are open in their own windows with a 🪟 in the sidebar."
+    }
+  ]
+}

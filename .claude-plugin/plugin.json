@@ -1,0 +1,10 @@
+{
+  "name": "window-marks",
+  "version": "1.0.0",
+  "description": "Marks Claude desktop sessions that are open in their own windows: a 🪟 at the start of the title while the window is open, gone when it closes.",
+  "author": { "name": "Martin Farach-Colton" },
+  "homepage": "https://github.com/mfarachcolton/claude-window-marks",
+  "repository": "https://github.com/mfarachcolton/claude-window-marks",
+  "license": "MIT",
+  "keywords": ["desktop", "sidebar", "windows", "sessions"]
+}
